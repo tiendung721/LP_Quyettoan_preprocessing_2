@@ -1,0 +1,7 @@
+{
+  "note": "File Excel hang ngay dang duoc link truc tiep o daily_tracking_file. Khi doi file, sua duong dan nay.",
+  "settings_path": "",
+  "daily_tracking_file": "C:/Users/Admin/Desktop/test/quyettoan_pwrtoys/quyet_toan_hang_ngay.xlsx",
+  "app_root": "C:/Users/Admin/Desktop/test/quyettoan_pwrtoys",
+  "database_path": "C:/Users/Admin/Desktop/test/quyettoan_pwrtoys/Database/app_state.db"
+}
